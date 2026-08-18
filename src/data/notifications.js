@@ -1,0 +1,58 @@
+const notifications = [
+  {
+    id: 'ntf-001',
+    type: 'booking_confirmed',
+    title: 'Booking Confirmed!',
+    message: 'Your Full Home Deep Cleaning is confirmed for Jan 28 at 10:00 AM. Provider: Rajesh Kumar',
+    time: '2 mins ago',
+    isRead: false,
+    icon: '✅',
+  },
+  {
+    id: 'ntf-002',
+    type: 'provider_assigned',
+    title: 'Provider Assigned',
+    message: 'Priya Sharma has been assigned for your Hair Cut & Styling on Jan 29 at 11:00 AM.',
+    time: '1 hour ago',
+    isRead: false,
+    icon: '👤',
+  },
+  {
+    id: 'ntf-003',
+    type: 'service_completed',
+    title: 'Service Completed',
+    message: 'Your AC Service is complete. Rate your experience with Manoj Gupta.',
+    time: '3 hours ago',
+    isRead: true,
+    icon: '🏠',
+  },
+  {
+    id: 'ntf-004',
+    type: 'payment_success',
+    title: 'Payment Successful',
+    message: '₹1,199 paid successfully for Full Home Deep Cleaning via UPI.',
+    time: '1 day ago',
+    isRead: true,
+    icon: '💳',
+  },
+  {
+    id: 'ntf-005',
+    type: 'offer',
+    title: 'Special Offer for You! 🎉',
+    message: 'Get 20% off on your next Bathroom Cleaning. Use code: CLEAN20. Valid till Jan 31.',
+    time: '2 days ago',
+    isRead: true,
+    icon: '🎁',
+  },
+  {
+    id: 'ntf-006',
+    type: 'service_started',
+    title: 'Provider On The Way',
+    message: 'Suresh Mishra is on his way for your Pipe Leak Repair. ETA: 15 minutes.',
+    time: '3 days ago',
+    isRead: true,
+    icon: '🚗',
+  },
+]
+
+export default notifications
